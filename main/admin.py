@@ -14,9 +14,9 @@ class ProductSizeInline(admin.TabularInline):
 
 
 class ProductAdmin(admin.ModelAdmin):
-    list_display = ['name', 'category', 'colors', 'price']
-    list_filter = ['category', 'colors']
-    search_fields = ['name', 'colors', 'description']
+    list_display = ['name', 'category', 'color', 'price']
+    list_filter = ['category', 'color']
+    search_fields = ['name', 'color', 'description']
     prepopulated_fields = {'slug': ('name',)}
     inlines = [ProductImageInline, ProductSizeInline]
 
