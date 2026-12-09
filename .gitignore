@@ -11,3 +11,15 @@ security.log
 db.sqlite3
 media/
 debug.log
+
+# Python compiled files
+*.py[cod]
+
+# Django generated files
+staticfiles/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
